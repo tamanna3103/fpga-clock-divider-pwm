@@ -15,7 +15,7 @@ Clock division and PWM are basic tools for controlling motor speed, servo positi
 ## How it was built
 Two counter-based modules, one per job, joined by a top-level module.
 
-## Run it
+## Simulation
 **Quartus Prime Lite 20.1 with ModelSim:** open `clock_pwm.qpf`, compile, then choose Tools > Run Simulation Tool > RTL Simulation.
 
 **Icarus Verilog:** `bash run_sim.sh`
